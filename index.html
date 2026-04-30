@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>あなたの顔が大きく見える原因タイプ診断</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        
+        <!-- Welcome Screen -->
+        <main id="screen-welcome" class="screen active">
+            <div class="welcome-content">
+                <p class="subtitle">40代の顔の変化に</p>
+                <h1 class="title">あなたの顔が大きく見える<br><span class="highlight">原因タイプ診断</span></h1>
+                
+                <div class="intro-card">
+                    <p>先に大事なことを言っておきます。</p>
+                    <ul class="intro-list">
+                        <li><span>✔</span> 正解は1つじゃなくてOK</li>
+                        <li><span>✔</span> ほとんどの人は2〜3個当てはまります</li>
+                        <li><span>✔</span> 当てはまったからダメ、ではありません</li>
+                    </ul>
+                    <p class="intro-conclusion">「当てはまる＝ちゃんと理由がある」<br>というだけです。</p>
+                    <p class="intro-action">鏡は見なくて大丈夫です。<br>今の自分を思い浮かべながら答えてみてください。</p>
+                </div>
+
+                <button id="btn-start" class="btn-primary">診断をはじめる</button>
+            </div>
+        </main>
+
+        <!-- Quiz Screen -->
+        <main id="screen-quiz" class="screen">
+            <header class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="progress-text">Q <span id="current-q">1</span> / <span id="total-q">16</span></div>
+            </header>
+
+            <div class="question-container">
+                <div class="question-card">
+                    <h2 id="question-text" class="question-text">質問テキストが入ります</h2>
+                </div>
+            </div>
+
+            <div class="answers-container">
+                <button class="btn-answer answer-yes" data-value="2">はい、よくある</button>
+                <button class="btn-answer answer-sometimes" data-value="1">たまにある・少しそう思う</button>
+                <button class="btn-answer answer-no" data-value="0">いいえ、当てはまらない</button>
+            </div>
+        </main>
+
+        <!-- Result Screen -->
+        <main id="screen-result" class="screen">
+            <div class="result-header">
+                <p>あなたに一番近いタイプは…</p>
+            </div>
+            
+            <div class="result-card">
+                <p id="result-subtitle" class="result-subtitle">サブタイトル</p>
+                <h1 id="result-title" class="result-title">結果タイトル</h1>
+                
+                <div class="result-features">
+                    <h3>このタイプの特徴</h3>
+                    <ul id="result-features-list"></ul>
+                </div>
+
+                <div class="result-description-box">
+                    <p id="result-description"></p>
+                </div>
+
+                <div class="result-advice-box">
+                    <h3 class="advice-heading">大切なポイント💡</h3>
+                    <p id="result-advice"></p>
+                </div>
+            </div>
+
+            <div class="other-results" id="other-results">
+                <h3>その他にもこんな傾向があります</h3>
+                <ul id="other-types-list"></ul>
+            </div>
+
+            <div class="exosome-section">
+                <h3>ここで重要な視点</h3>
+                <p>多くの人がやってしまうのが、「全部一気に何とかしよう」とすること。でも、それが一番失敗しやすいのです。まずは、<strong>「自分はどれが強いか」を知るだけでいい。</strong></p>
+                
+                <div class="bonus-box">
+                    <h4>＋αのケア：「エクソソーム」について</h4>
+                    <p>セルフケアだけだと、「整っても戻る」「良い日と悪い日の差が大きい」という人が増えてきます。この「戻り」を緩やかにし、<strong>整えた状態を戻りにくくするための安定ケア</strong>として、エクソソームという選択肢もあります。</p>
+                    <p>変化より、安定の方が大事という視点を持ってみましょう。</p>
+                </div>
+            </div>
+
+            <button id="btn-retry" class="btn-secondary">もう一度診断する</button>
+        </main>
+
+    </div>
+    
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
